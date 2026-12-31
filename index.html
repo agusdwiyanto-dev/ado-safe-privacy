@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — ADo Safe</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      margin: 0;
+      padding: 24px 16px;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1d4ed8;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; color: #0f172a; }
+    h2 { margin-top: 28px; font-size: 18px; color: #1d4ed8; }
+    .meta { color: #64748b; font-size: 13px; margin-bottom: 24px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 13px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">ADo Apps • Parental Control</div>
+    <h1>Kebijakan Privasi ADo Safe</h1>
+    <div class="meta">Terakhir diperbarui: 31 Desember 2026 • Package: <code>id.adoapps.adosafe</code></div>
+
+    <p>
+      <strong>ADo Safe</strong> (dikembangkan oleh <strong>ADo Apps</strong>) adalah aplikasi pengawasan anak
+      (<em>Parental Control</em>) yang membantu orang tua memantau dan melindungi aktivitas digital anak secara aman
+      dan transparan. Kami sangat menghargai privasi keluarga Anda.
+    </p>
+
+    <h2>1. Informasi yang Kami Kumpulkan</h2>
+    <ul>
+      <li><strong>Informasi Akun Orang Tua:</strong> Alamat email yang digunakan untuk login (Firebase Authentication), kode pairing perangkat anak, dan status langganan/lisensi PRO.</li>
+      <li><strong>Aktivitas &amp; Penggunaan Aplikasi (Usage Access):</strong> Daftar aplikasi yang dibuka di perangkat anak serta durasi waktu layar harian agar orang tua dapat mengatur batas penggunaan.</li>
+      <li><strong>Lokasi Perangkat (GPS):</strong> Koordinat lokasi perangkat anak untuk fitur Peta Lokasi, Zona Aman (<em>Geofencing</em>), dan pengiriman lokasi saat tombol SOS Darurat ditekan.</li>
+      <li><strong>Pesan Chat:</strong> Pesan teks yang dikirim antara perangkat Orang Tua dan perangkat Anak di dalam aplikasi.</li>
+    </ul>
+
+    <h2>2. Pengungkapan Izin Khusus Android (Prominent Disclosure)</h2>
+    <ul>
+      <li><strong>AccessibilityService API:</strong> Digunakan semata-mata untuk mendeteksi aplikasi yang sedang dibuka di perangkat anak agar dapat menerapkan pemblokiran aplikasi, jadwal tidur/belajar, dan mencegah perubahan izin tanpa PIN Orang Tua. ADo Safe tidak mengumpulkan kata sandi, isi pesan dari aplikasi pihak ketiga, atau data sensitif lainnya melalui layanan ini.</li>
+      <li><strong>Device Administrator (Opsional):</strong> Digunakan untuk mencegah penghapusan aplikasi ADo Safe di perangkat anak tanpa persetujuan orang tua.</li>
+      <li><strong>Display Over Other Apps (Overlay):</strong> Digunakan untuk menampilkan layar pembatasan akses saat waktu layar habis atau aplikasi diblokir.</li>
+    </ul>
+
+    <h2>3. Penyimpanan &amp; Keamanan Data</h2>
+    <p>
+      Seluruh data disinkronkan melalui layanan Google Firebase (Cloud Firestore &amp; Firebase Authentication) dengan
+      enkripsi saat transit (HTTPS/TLS) dan aturan keamanan akses berbasis akun. Kami <strong>tidak pernah</strong>
+      menjual, menyewakan, atau membagikan data pribadi Anda maupun anak Anda kepada pihak ketiga untuk keperluan iklan.
+    </p>
+
+    <h2>4. Kontrol Orang Tua &amp; Penghapusan Data</h2>
+    <p>
+      Orang tua memiliki kendali penuh untuk mengubah aturan, memutus tautan perangkat anak, menonaktifkan izin
+      aplikasi kapan saja menggunakan PIN Orang Tua, atau meminta penghapusan akun beserta seluruh data terkait
+      dengan menghubungi kami melalui email di bawah ini.
+    </p>
+
+    <h2>5. Hubungi Kami</h2>
+    <p>
+      Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi ini atau ingin mengajukan permintaan penghapusan data,
+      silakan hubungi kami di:<br />
+      <strong>Email:</strong> <a href="mailto:agusdwiyanto.dev@gmail.com">agusdwiyanto.dev@gmail.com</a><br />
+      <strong>Developer:</strong> ADo Apps
+    </p>
+
+    <div class="footer">
+      &copy; 2026 ADo Apps. Seluruh hak cipta dilindungi.
+    </div>
+  </div>
+</body>
+</html>
